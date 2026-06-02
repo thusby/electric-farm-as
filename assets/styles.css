@@ -316,6 +316,11 @@ h3 {
   padding-block: 32px;
 }
 
+.cta + .cta {
+  border-top: 0;
+  margin-top: -50px;
+}
+
 .cta .button {
   justify-self: end;
 }
